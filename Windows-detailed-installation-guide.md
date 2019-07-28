@@ -1,6 +1,4 @@
-Welcome to the 7Eleven-Python wiki!
-
-Here are the long winded installation guides:
+\Here are the long winded installation guides:
 
 # Windows
 
